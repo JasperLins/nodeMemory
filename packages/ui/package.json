@@ -1,0 +1,36 @@
+{
+  "name": "@nodememory/ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NodeMemory 共享 UI 组件：Canvas 画布、节点、面板（React Flow）",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    },
+    "./styles.css": "./src/styles.css"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit && echo \"ui: type-check passed\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "echo \"ui: no tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "@nodememory/core": "workspace:*",
+    "@xyflow/react": "^12.3.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}

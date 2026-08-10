@@ -1,0 +1,9 @@
+packages:
+  # 可复用包（无平台依赖优先）
+  - "packages/*"
+  # 应用壳
+  - "apps/*"
+  # apps/desktop 的前端与 Tauri 子目录不算独立包
+  - "apps/desktop"
+allowBuilds:
+  esbuild: true

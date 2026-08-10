@@ -1,0 +1,46 @@
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+build/
+*.tsbuildinfo
+out/
+
+# Tauri / Rust
+apps/desktop/src-tauri/target/
+**/target/
+*.rs.bk
+# Tauri 自动生成的 schema/权限文件（构建产物，不入库）
+**/src-tauri/gen/
+
+# 移动端原生工程产物
+apps/mobile/gen/
+apps/mobile/.tauri/
+
+# 本地环境与密钥
+.env
+.env.*
+!.env.example
+*.local
+
+# 编辑器
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 日志与缓存
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.cache/
+.eslintcache
+
+# 测试覆盖率
+coverage/
+.nyc_output/

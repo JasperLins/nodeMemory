@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+out
+coverage
+**/target
+pnpm-lock.yaml
+*.min.js
+apps/mobile/gen

@@ -1,0 +1,41 @@
+/* NodeMemory UI 基础样式 + 主题变量
+ * 配色依据：demand-prd.md §6.2 配色方案
+ * React Flow 样式由 apps/desktop 在入口引入 @xyflow/react/dist/style.css
+ */
+
+:root {
+  /* 深色主题（默认） */
+  --nm-bg: #0e0f13;
+  --nm-panel-bg: #171a21;
+  --nm-canvas-bg: #0e0f13;
+  --nm-grid: #1f232c;
+  --nm-text: #e6e8ee;
+  --nm-text-muted: #9aa1ad;
+  --nm-border: #262b36;
+  --nm-accent: #5b8def;
+  --nm-success: #3dd68c;
+  --nm-warn: #f5b73a;
+  --nm-danger: #f26b6b;
+}
+
+[data-theme='light'] {
+  --nm-bg: #ffffff;
+  --nm-panel-bg: #f7f8fa;
+  --nm-canvas-bg: #ffffff;
+  --nm-grid: #e5e7eb;
+  --nm-text: #1f232c;
+  --nm-text-muted: #6b7280;
+  --nm-border: #e5e7eb;
+  --nm-accent: #3b6fd6;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+.nm-node-card:hover {
+  border-color: var(--nm-accent);
+}

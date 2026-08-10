@@ -1,0 +1,33 @@
+# 统一换行符：仓库内统一 LF，本地按 OS 检出
+# 解决 Windows (CRLF) 与 macOS/Linux (LF) 协作时的换行符冲突
+
+* text=auto eol=lf
+
+# 二进制文件，不做换行符转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pdf binary
+*.zip binary
+*.gz binary
+
+# Markdown 保留原样（有时含 CRLF 硬换行）
+*.md text eol=lf
+
+# Rust / TOML 强制 LF
+*.rs text eol=lf
+*.toml text eol=lf
+
+# shell / batch 按平台
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

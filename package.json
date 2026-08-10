@@ -1,0 +1,27 @@
+{
+  "name": "nodememory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NodeMemory - 本地优先的节点记忆工具（Canvas + 时间节点 + AI）",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@11.21.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @nodememory/desktop dev",
+    "build": "pnpm -r --filter=./packages/* run build && pnpm --filter @nodememory/desktop build",
+    "tauri": "pnpm --filter @nodememory/desktop tauri",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "pnpm -r run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,yml,yaml}\" --ignore-path .gitignore",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,yml,yaml}\" --ignore-path .gitignore",
+    "test": "pnpm -r run test",
+    "clean": "pnpm -r exec rimraf dist node_modules/.cache"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.6.3"
+  }
+}
